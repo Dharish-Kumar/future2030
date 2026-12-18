@@ -1,0 +1,211 @@
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0b1120;
+  color: #d6e0f5;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section {
+  padding: 60px 0;
+}
+
+.dark {
+  background-color: #111a2e;
+}
+
+.title {
+  color: #3b9eff;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+/* Header */
+header {
+  background-color: #0a0f1c;
+  border-bottom: 2px solid #1e3a6b;
+  padding: 15px 0;
+}
+
+.header-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #ffffff;
+}
+
+.logo span {
+  color: #3b9eff;
+}
+
+nav a {
+  color: #d6e0f5;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+nav a:hover {
+  color: #3b9eff;
+}
+
+/* Home */
+.hero {
+  text-align: center;
+  padding: 100px 0;
+}
+
+.hero h1 {
+  font-size: 40px;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #3b9eff;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 25px;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  background-color: #1e6fd9;
+  color: #ffffff;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #3b9eff;
+}
+
+/* Boxes */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.box {
+  background-color: #16213a;
+  border: 1px solid #1e3a6b;
+  border-radius: 6px;
+  padding: 20px;
+}
+
+.box h3 {
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.center {
+  text-align: center;
+}
+
+/* Timeline table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #1e3a6b;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #1e6fd9;
+  color: #ffffff;
+}
+
+td:first-child {
+  color: #3b9eff;
+  font-weight: bold;
+  width: 100px;
+}
+
+/* Contact form */
+form {
+  max-width: 500px;
+  margin: auto;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  background-color: #16213a;
+  border: 1px solid #1e3a6b;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+/* Footer */
+footer {
+  background-color: #0a0f1c;
+  border-top: 2px solid #1e3a6b;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Tablet */
+@media (max-width: 800px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .header-box {
+    flex-direction: column;
+  }
+
+  nav {
+    margin-top: 10px;
+    text-align: center;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px 8px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
